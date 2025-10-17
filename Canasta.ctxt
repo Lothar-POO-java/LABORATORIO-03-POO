@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Canasta
+comment1.params=
+comment1.target=Canasta()
+comment2.params=articulo
+comment2.target=void\ agregarArticulo(Articulo)
+comment3.params=
+comment3.target=double\ calcularTotalPagar()
+comment4.params=
+comment4.target=void\ mostrarArticulos()
+numComments=5

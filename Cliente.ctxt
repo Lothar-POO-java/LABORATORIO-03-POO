@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Cliente
+comment1.params=id\ nombres\ direccion\ celular
+comment1.target=Cliente(int,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=a
+comment2.target=void\ agregarArticuloACanasta(Articulo)
+comment3.params=
+comment3.target=double\ calcularTotalPagar()
+comment4.params=
+comment4.target=java.lang.String\ toString()
+numComments=5
